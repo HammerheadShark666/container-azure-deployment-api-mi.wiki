@@ -4,7 +4,7 @@
 - [Create Container App](./Create-Container-App)
 - [Create Container Registry](./Create-Container-Registry)
 - [Setup GitHub Workflow](./Setup-GitHub-Workflow)
-- [Test](./Swansong.Service)
+- [Test](./Test)
 ​​ ​​ 
 
 ​ 
