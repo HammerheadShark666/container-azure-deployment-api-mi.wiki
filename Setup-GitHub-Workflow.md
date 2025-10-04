@@ -57,3 +57,7 @@ jobs:
         environmentVariables: |
           ASPNETCORE_ENVIRONMENT=Development
 ```
+
+
+
+<img width="700" src="https://github.com/user-attachments/assets/9b36e3da-6c44-4078-9758-5c367afb8763" />
