@@ -2,12 +2,27 @@
 
 In Github setup the following secrets:
 
-RESOURCE_GROUP
-AZURE_CONTAINER_REGISTRY 
-AZURE_REGISTRY_USERNAME 
-AZURE_REGISTRY_PASSWORD  
-CONTAINER_APP_NAME
-AZURE_CREDENTIALS
+* RESOURCE_GROUP - Resource group azure services are in
+* AZURE_CONTAINER_REGISTRY -  Azure container registry name
+* AZURE_REGISTRY_USERNAME - Azure container registry admin username
+* AZURE_REGISTRY_PASSWORD Azure container registry admin password 
+* CONTAINER_APP_NAME - Container app name
+* AZURE_CREDENTIALS - Credentials from creating Service Principal in Azure
+
+
+### Create Service Principal
+
+Run these command to create service principal and get AZURE_CREDENTIALS value.
+
+```
+az login --tenant <tenantId>
+az account set --subscription <subscriptionId>
+az ad sp create-for-rbac --name "sp-container-registry-global" --role contributor --scopes /subscriptions/<subscriptionId> --sdk-auth
+```
+
+### Github Workflow file
+
+This is the Github workflow file used to build the container image and deploy it to the container registry.
 
 ```
  # Deploy
@@ -59,10 +74,14 @@ jobs:
           ASPNETCORE_ENVIRONMENT=Development
 ```
 
-
+### Workflow Process
 
 <img width="400" src="https://github.com/user-attachments/assets/9b36e3da-6c44-4078-9758-5c367afb8763" />
 
-<img width="700" src="https://github.com/user-attachments/assets/edddc2a6-3506-4c69-aa0b-1f3596fbc162" />
+### Container Registry 
 
-<img width="700" height="381" alt="image" src="https://github.com/user-attachments/assets/edf10fa9-8058-44c2-a8cf-7c7e2ac086f4" />
+<img width="1200" src="https://github.com/user-attachments/assets/edddc2a6-3506-4c69-aa0b-1f3596fbc162" />
+
+### Container App
+
+<img width="1200" src="https://github.com/user-attachments/assets/edf10fa9-8058-44c2-a8cf-7c7e2ac086f4" />
