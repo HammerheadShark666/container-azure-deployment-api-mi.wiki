@@ -2,7 +2,7 @@
 
 Enter details and set pricing plan to basic.
 
-<img width="700" src="https://github.com/user-attachments/assets/8b4202ad-04f8-4325-9dc3-62979e07e61c" />
+<img width="700" src="https://github.com/user-attachments/assets/d1d55b11-9ce9-4ab6-9f17-4e93e37cac9d" />
 
 Leave remaining options as default and create the container registry.
 
@@ -10,6 +10,6 @@ Leave remaining options as default and create the container registry.
 
 In the container repository, go to Access Keys and select Admin User.
 
-<img width="500" src="https://github.com/user-attachments/assets/5999a6b9-105b-48c8-bf7a-0638376cef57" />
+<img width="700" src="https://github.com/user-attachments/assets/8913c2c1-c15f-4e72-b074-20fd9deac469" />
 
 Username and password will be used to access the container registry from command line.
