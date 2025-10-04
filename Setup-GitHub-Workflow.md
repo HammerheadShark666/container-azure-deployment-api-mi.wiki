@@ -1,5 +1,12 @@
 # Setup GitHub Workflow
 
+
+secrets.AZURE_CONTAINER_REGISTRY 
+secrets.AZURE_REGISTRY_USERNAME 
+secrets.AZURE_REGISTRY_PASSWORD  
+secrets.CONTAINER_APP_NAME
+secrets.RESOURCE_GROUP
+
 ```
  # Deploy
 name: Deploy to Azure Container App
