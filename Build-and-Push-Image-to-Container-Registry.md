@@ -7,25 +7,24 @@ This is done by:
 
 In GitBash run the docker build command to build the image.
 ```
-docker build -t prcrcontainerdeployement.azurecr.io/container-azure-deployment-api:latest ./container-azure-deployment-api
+docker build -t prcrcontainerdeployment.azurecr.io/container-azure-deployment-api:latest ./container-azure-deployment-api
 ```
 
 ### Login to container registry
 To login into the container registry use the following command with the password that was in Access Key in container registry.
 ```
-docker login prcrcontainerdeployement.azurecr.io -u prcrcontainerdeployement -p <password>
+docker login prcrcontainerdeployment.azurecr.io -u prcrcontainerdeployment -p <password>
 ```
 
 ### Push image to container registry
 To push the image to container registry run this command.
 ```
-docker push prcrcontainerdeployement.azurecr.io/container-azure-deployment-api:latest
+docker push prcrcontainerdeployment.azurecr.io/container-azure-deployment-api:latest
 ```
 
 ### Push Image
 
 The pushed image can now be seen in the container repository.
 
-<img width="900" src="https://github.com/user-attachments/assets/81bbbef8-f934-48ca-b78a-a4c5aa9192f9" />
-
+<img width="900" src="https://github.com/user-attachments/assets/ed9496df-1e67-43e5-85db-8670bfcf2b0e" />
 
