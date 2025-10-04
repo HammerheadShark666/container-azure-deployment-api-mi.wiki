@@ -8,10 +8,14 @@ Then select ASP.NET Core Web API project template and click next.
 
 ### Configure Project
 
-<img width="700" src="https://github.com/user-attachments/assets/ffe59afc-872a-4409-b2cf-09dc3cc4df46" />
+<img width="700" src="https://github.com/user-attachments/assets/22063a02-1267-4282-a4ab-cc57ef864868" />
 
 ### Additional Information
 
 <img width="700" src="https://github.com/user-attachments/assets/cdb991d8-77a8-42ae-9277-67532dc3c914" />
 
 Keep defaults in additional information and click create button
+
+### Project Created
+
+<img width="700" src="https://github.com/user-attachments/assets/82003d3c-b63f-4bce-b482-ad84eb384d02" />
