@@ -16,9 +16,9 @@ In the code page select code button and copy the value on the SSH tab.  This is 
  
 In Git Bash, clone repository to a directory.
 
-<img width="700" src="https://github.com/user-attachments/assets/4101c8fa-b08c-4cd2-96ff-ed2c3b348e07" />
+<img width="700" src="https://github.com/user-attachments/assets/bcdbcde1-1f6e-4276-802c-6791e075563b" />
 
 ### Cloned Repository
 
-<img width="700" src="https://github.com/user-attachments/assets/eb8399ed-ead7-4406-9e21-4ab943cbb489" />
+<img width="700" src="https://github.com/user-attachments/assets/d68142ef-d14b-4a39-b31b-db57b6308a2f" />
 
