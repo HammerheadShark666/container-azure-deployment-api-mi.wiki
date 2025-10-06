@@ -25,7 +25,7 @@ az ad sp create-for-rbac --name <name> --role contributor --scopes /subscription
 This is the Github workflow file used to build the container image and deploy it to the container registry.
 
 ```
- # Deploy
+  # Deploy
 name: Deploy to Azure Container App
 
 on:
@@ -39,31 +39,38 @@ jobs:
     runs-on: ubuntu-latest 
     steps:
     - uses: actions/checkout@v4	
+    
     - name: Setup .NET Core
       uses: actions/setup-dotnet@v4
       with:
         dotnet-version: 8.0.x		
+        
     - name: Build
-      run: dotnet build ./container-deployment-api/container-deployment-api.csproj --configuration Release 
+      run: dotnet build ./container-azure-deployment-api/container-azure-deployment-api.csproj --configuration Release 
+      
     - name: Set up Docker Buildx
       uses: docker/setup-buildx-action@v3
+      
     - name: Log in to ACR
       uses: docker/login-action@v3
       with:
         registry: ${{ secrets.AZURE_CONTAINER_REGISTRY }}.azurecr.io
         username: ${{ secrets.AZURE_REGISTRY_USERNAME }}
         password: ${{ secrets.AZURE_REGISTRY_PASSWORD }}	
+        
     - name: Build and push container image to ACR
       uses: docker/build-push-action@v6
       with:
-        context: container-deployment-api
+        context: container-azure-deployment-api
         push: true
         tags: ${{ secrets.AZURE_CONTAINER_REGISTRY}}.azurecr.io/${{ secrets.CONTAINER_APP_NAME }}:${{ github.sha }}
-        file: container-deployment-api/Dockerfile 
+        file: container-azure-deployment-api/Dockerfile 
+        
     - name: Azure Login
       uses: azure/login@v2
       with:
         creds: ${{ secrets.AZURE_CREDENTIALS }} 
+        
     - name: Deploy and Azure Container Apps
       uses: azure/container-apps-deploy-action@v1	  
       with:
@@ -72,6 +79,7 @@ jobs:
         containerAppName: ${{ secrets.CONTAINER_APP_NAME }}
         environmentVariables: |
           ASPNETCORE_ENVIRONMENT=Development
+
 ```
 
 ### Workflow Process
