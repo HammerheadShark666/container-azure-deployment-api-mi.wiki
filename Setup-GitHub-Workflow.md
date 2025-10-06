@@ -17,7 +17,7 @@ Run these command to create service principal and get AZURE_CREDENTIALS value.
 ```
 az login --tenant <tenantId>
 az account set --subscription <subscriptionId>
-az ad sp create-for-rbac --name "sp-container-registry-global" --role contributor --scopes /subscriptions/<subscriptionId> --sdk-auth
+az ad sp create-for-rbac --name <name> --role contributor --scopes /subscriptions/<subscriptionId> --sdk-auth
 ```
 
 ### Github Workflow file
