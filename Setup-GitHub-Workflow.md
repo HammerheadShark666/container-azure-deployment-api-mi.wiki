@@ -2,11 +2,12 @@
 
 In Github setup the following secrets:
 
-* RESOURCE_GROUP - Resource group azure services are in
+* AZURE_RESOURCE_GROUP - Resource group azure services are in
 * AZURE_CONTAINER_REGISTRY -  Azure container registry name
 * AZURE_REGISTRY_USERNAME - Azure container registry admin username
 * AZURE_REGISTRY_PASSWORD Azure container registry admin password 
-* CONTAINER_APP_NAME - Container app name
+* AZURE_CONTAINER_APP_NAME - Container app name
+* AZURE_CONTAINER_APP_NAME - Name of container in registry
 * AZURE_CREDENTIALS - Credentials from creating Service Principal in Azure
 
 
@@ -63,7 +64,7 @@ jobs:
       with:
         context: container-azure-deployment-api
         push: true
-        tags: ${{ secrets.AZURE_CONTAINER_REGISTRY}}.azurecr.io/${{ secrets.CONTAINER_APP_NAME }}:${{ github.sha }}
+        tags: ${{ secrets.AZURE_CONTAINER_REGISTRY}}.azurecr.io/${{ secrets.AZURE_CONTAINER_NAME }}:${{ github.sha }}
         file: container-azure-deployment-api/Dockerfile 
         
     - name: Azure Login
@@ -74,11 +75,12 @@ jobs:
     - name: Deploy and Azure Container Apps
       uses: azure/container-apps-deploy-action@v1	  
       with:
-        imageToDeploy: ${{ secrets.AZURE_CONTAINER_REGISTRY }}.azurecr.io/${{ secrets.CONTAINER_APP_NAME }}:${{ github.sha }}
-        resourceGroup: ${{ secrets.RESOURCE_GROUP }}
-        containerAppName: ${{ secrets.CONTAINER_APP_NAME }}
+        imageToDeploy: ${{ secrets.AZURE_CONTAINER_REGISTRY }}.azurecr.io/${{ secrets.AZURE_CONTAINER_NAME }}:${{ github.sha }}
+        resourceGroup: ${{ secrets.AZURE_RESOURCE_GROUP }}
+        containerAppName: ${{ secrets.AZURE_CONTAINER_APP_NAME }}
         environmentVariables: |
           ASPNETCORE_ENVIRONMENT=Development
+
 
 ```
 
