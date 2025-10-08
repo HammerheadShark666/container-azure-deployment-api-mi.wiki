@@ -9,8 +9,7 @@ In Github setup the following secrets:
 * AZURE_CONTAINER_APP_NAME - Container app name
 * AZURE_CONTAINER_APP_NAME - Name of container in registry
 * AZURE_CREDENTIALS - Credentials from creating Service Principal in Azure
-
-
+ 
 ### Create Service Principal
 
 Run these command to create service principal and get AZURE_CREDENTIALS value.
