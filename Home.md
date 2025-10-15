@@ -8,28 +8,6 @@ This project demonstrates how to create a containerized .NET api, store it in Gi
 - [Create Container Registry](./Create-Container-Registry)
 - [Build Image and Push to Container Registry](./Build-and-Push)
 - [Create Container App](./Create-Container-App)
-- [Setup GitHub Workflow](./Setup-GitHub-Workflow)
+- [GitHub Workflow](./GitHub-Workflow)
 - [Test](./Test)
-​​ ​​ 
 
-​ 
-
-​ 
-
-​ 
-
-​​ 
-
-​ 
-​​ 
-
-​ 
-
-​ 
-
-​ 
-
-​
-​ 
-
-​
