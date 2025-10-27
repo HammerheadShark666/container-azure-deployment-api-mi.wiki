@@ -1,5 +1,7 @@
  
 
+### Create Managed Identity
+
 <p>Welcome to the container-azure-deployment-api-mi wiki!</p>
 <p>Create manage identity</p>
 <p>🌐 1. Create or use an existing User Assigned Managed Identity</p>
@@ -12,7 +14,7 @@
 
 <img width="700" src="https://github.com/user-attachments/assets/78512701-6400-4bf9-9b1b-dda27aef19f3" />
 
- 
+### Add Federated Credential for GitHub
 <ol start="2">
 <li>Add a Federated Credential for GitHub</li>
 </ol>
@@ -30,6 +32,8 @@
 
 <img width="700" src="https://github.com/user-attachments/assets/5571a821-8984-4398-abd2-5288de3d2d6d" />
 
+
+### Assign Roles to the Managed Identity
  
 <ol start="3">
 <li>Assign Roles to the Managed Identity
@@ -41,6 +45,9 @@
 <p>Assign access to User assigned managed identity</p>
 <p>Select your identity → Review + Assign</p>
 
+
+### Create Container App
+
 <img width="700" src="https://github.com/user-attachments/assets/7310d8a5-ba55-4c99-af45-f7e12269ee0d" />
   
 <img width="700" src="https://github.com/user-attachments/assets/73208e46-7ce7-45e6-b50b-de3019af497d" /> 
@@ -48,7 +55,7 @@
 <img width="700" src="https://github.com/user-attachments/assets/08dcf103-d9d6-4e6a-8248-2745cd6eabb5" />
 
 
-
+### Set Container App Contributor Role
  
 <p>➕ Container App Contributor Role</p>
 <p>Go to your Container App.</p>
@@ -66,7 +73,7 @@
 <img width="700" src="https://github.com/user-attachments/assets/def3724e-23b9-4f4f-8dc5-e50f617cd77e" /> 
 
  
-# CHECK
+### Set Up GitHub for Workflow
  
 <ol start="4">
 <li>Get the Identity &amp; Subscription Info</li>
