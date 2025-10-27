@@ -1,8 +1,4 @@
-<html>
-<body>
-<!--StartFragment-->
- 
---
+<img width="757" height="526" alt="image" src="https://private-user-images.githubusercontent.com/103519731/498962816-78512701-6400-4bf9-9b1b-dda27aef19f3.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjE1Nzg2MTMsIm5iZiI6MTc2MTU3ODMxMywicGF0aCI6Ii8xMDM1MTk3MzEvNDk4OTYyODE2LTc4NTEyNzAxLTY0MDAtNGJmOS05YjFiLWRkYTI3YWVmMTlmMy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUxMDI3JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MTAyN1QxNTE4MzNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wYzNmOWNmN2Q5MjljYjY5YjljNTcwMWRhNTAxOTlmZjhhN2EwY2EyZTNiZDU5NWFiYzY4NWFlOWQwZWMzYmZmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.SE3emGM4Ksqyxco_mqdiJVDF3tRuDet_qXSBD-934Mw" content-type-secured-asset="image/png"> 
 <p>Welcome to the container-azure-deployment-api-mi wiki!</p>
 <p>Create manage identity</p>
 <p>🌐 1. Create or use an existing User Assigned Managed Identity</p>
