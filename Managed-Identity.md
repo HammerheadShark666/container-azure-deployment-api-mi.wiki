@@ -1,18 +1,25 @@
  
+### Overview
+
+This project uses Azure User-Assigned Managed Identity to allow GitHub actions to access the Azure Container for deployment. 
+### CHECK ABOVE
+
 
 ### Create Managed Identity
 
-<p>Welcome to the container-azure-deployment-api-mi wiki!</p>
-<p>Create manage identity</p>
-<p>🌐 1. Create or use an existing User Assigned Managed Identity</p>
-<p>Go to Azure Portal → Search “Managed Identities” → select or create one:</p>
-<p>Click “+ Create”</p>
-<p>Select Subscription and Resource group</p>
-<p>Give it a Name, click Review + Create → Create</p>
-<p>✅ This identity will be used by GitHub Actions via OIDC.</p>
-
+1. In Azure Portal search for Managed Identities and click create. 
+2. Select Subscription and Resource group. 
+3. Give the Managed Identity a name and click create.
+4. This Managed Identity will be used by GitHub Actions via OIDC.  
 
 <img width="700" src="https://github.com/user-attachments/assets/78512701-6400-4bf9-9b1b-dda27aef19f3" />
+
+
+
+
+
+
+
 
 ### Add Federated Credential for GitHub
 <ol start="2">
