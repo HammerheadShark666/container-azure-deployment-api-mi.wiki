@@ -14,30 +14,18 @@ This project uses Azure User-Assigned Managed Identity to allow GitHub actions t
 
 <img width="700" src="https://github.com/user-attachments/assets/78512701-6400-4bf9-9b1b-dda27aef19f3" />
 
-
-
-
-
-
-
-
 ### Add Federated Credential for GitHub
-<ol start="2">
-<li>Add a Federated Credential for GitHub</li>
-</ol>
-<p>Open the Managed Identity you just created.</p>
-<p>In the left menu, go to “Federated credentials” → “+ Add credential”</p>
-<p>In the wizard:</p>
-<p>Federated credential scenario: choose GitHub Actions</p>
-<p>Organization: enter your GitHub org or username</p>
-<p>Repository: enter org/repo</p>
-<p>Entity type: choose Branch</p>
-<p>Branch name: enter main</p>
-<p>Name: give it something like github-main-oidc</p>
-<p>Click Add</p>
-<p>✅ Now your GitHub Actions workflows from the main branch can authenticate to Azure without secrets.</p>
 
+1. Open the Managed Identity you just created.
+2. Select Federated credentials from left menu and then Add credential.
+3. In Federated credential scenario choose GitHub Actions.
+4. Enter GitHub details and give credentials a name.
+5. Click Add.
+6. Now your GitHub Actions workflows from the main branch can authenticate to Azure without secrets.
+ 
 <img width="700" src="https://github.com/user-attachments/assets/5571a821-8984-4398-abd2-5288de3d2d6d" />
+
+
 
 
 ### Assign Roles to the Managed Identity
