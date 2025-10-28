@@ -24,26 +24,25 @@ This project uses Azure User-Assigned Managed Identity to allow GitHub actions t
 6. Now your GitHub Actions workflows from the main branch can authenticate to Azure without secrets.
  
 <img width="700" src="https://github.com/user-attachments/assets/5571a821-8984-4398-abd2-5288de3d2d6d" />
-
-
-
-
+  
 ### Assign Roles to the Managed Identity
- 
-<ol start="3">
-<li>Assign Roles to the Managed Identity
-➕ ACR Push Role</li>
-</ol>
-<p>Go to your Container Registry in Azure Portal.</p>
-<p>On the left, go to Access control (IAM) → Add role assignment</p>
-<p>Choose Role = AcrPush → Next</p>
-<p>Assign access to User assigned managed identity</p>
-<p>Select your identity → Review + Assign</p>
+  
+1. Go to your Container Registry in Azure Portal.
+2. Go to Access control (IAM) and select Add role assignment
+3. Choose AcrPush role.
 
+<img width="700" src="https://github.com/user-attachments/assets/bfafb713-3026-4b11-8761-ab10d8b829b4" /> 
+
+4. Assign access to User assigned managed identity 
+5. Select your identity → Review + Assign 
+
+
+
+<img width="700" src="https://github.com/user-attachments/assets/7310d8a5-ba55-4c99-af45-f7e12269ee0d" />
 
 ### Create Container App
 
-<img width="700" src="https://github.com/user-attachments/assets/7310d8a5-ba55-4c99-af45-f7e12269ee0d" />
+
   
 <img width="700" src="https://github.com/user-attachments/assets/73208e46-7ce7-45e6-b50b-de3019af497d" /> 
 <img width="700" src="https://github.com/user-attachments/assets/2748a4fd-b026-4576-958a-147045bad2f3" />
