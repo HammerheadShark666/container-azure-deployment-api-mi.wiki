@@ -12,7 +12,7 @@ This project uses Azure User-Assigned Managed Identity to allow GitHub actions t
 3. Give the Managed Identity a name and click create.
 4. This Managed Identity will be used by GitHub Actions via OIDC.  
 
-<img width="700" src="https://github.com/user-attachments/assets/78512701-6400-4bf9-9b1b-dda27aef19f3" />
+<img width="500" src="https://github.com/user-attachments/assets/78512701-6400-4bf9-9b1b-dda27aef19f3" />
 
 ### Add Federated Credential for GitHub
 
@@ -23,48 +23,46 @@ This project uses Azure User-Assigned Managed Identity to allow GitHub actions t
 5. Click Add.
 6. Now your GitHub Actions workflows from the main branch can authenticate to Azure without secrets.
  
-<img width="700" src="https://github.com/user-attachments/assets/5571a821-8984-4398-abd2-5288de3d2d6d" />
+<img width="500" src="https://github.com/user-attachments/assets/5571a821-8984-4398-abd2-5288de3d2d6d" />
   
 ### Assign Roles to the Managed Identity
   
 1. Go to your Container Registry in Azure Portal.
-2. Go to Access control (IAM) and select Add role assignment
+2. Go to Access control (IAM) and select Add role assignment.
 3. Choose AcrPush role.
 
-<img width="700" src="https://github.com/user-attachments/assets/bfafb713-3026-4b11-8761-ab10d8b829b4" /> 
+<img width="500" src="https://github.com/user-attachments/assets/bfafb713-3026-4b11-8761-ab10d8b829b4" /> 
 
-4. Assign access to User assigned managed identity 
-5. Select your identity → Review + Assign 
+4. Assign access to User assigned managed identity .
+5. Select your identity and save.
 
 
 
-<img width="700" src="https://github.com/user-attachments/assets/7310d8a5-ba55-4c99-af45-f7e12269ee0d" />
+<img width="500" src="https://github.com/user-attachments/assets/7310d8a5-ba55-4c99-af45-f7e12269ee0d" />
 
 ### Create Container App
-
-
+ 
+1. Select Container Apps and Create.
+2. Select Resource Group and give it a name, and set deployment source to controller image.
   
-<img width="700" src="https://github.com/user-attachments/assets/73208e46-7ce7-45e6-b50b-de3019af497d" /> 
-<img width="700" src="https://github.com/user-attachments/assets/2748a4fd-b026-4576-958a-147045bad2f3" />
-<img width="700" src="https://github.com/user-attachments/assets/08dcf103-d9d6-4e6a-8248-2745cd6eabb5" />
+<img width="500" src="https://github.com/user-attachments/assets/73208e46-7ce7-45e6-b50b-de3019af497d" /> 
+
+3. Next enter the repository details.
+
+<img width="500" src="https://github.com/user-attachments/assets/2748a4fd-b026-4576-958a-147045bad2f3" />
+
+4. Then enable ingress and accepting traffic from anywhere.
+
+<img width="500" src="https://github.com/user-attachments/assets/08dcf103-d9d6-4e6a-8248-2745cd6eabb5" />
 
 
 ### Set Container App Contributor Role
- 
-<p>➕ Container App Contributor Role</p>
-<p>Go to your Container App.</p>
-<p>Again, Access control (IAM) → Add role assignment</p>
-<p>Role = Contributor</p>
-<p>Assign access to your managed identity → Review + Assign</p>
-<p>✅ Now this identity can push images to ACR and update Container Apps.</p>
-
-
-
-<img width="700" src="https://github.com/user-attachments/assets/4b2f0830-c0b6-4897-b8f4-440cd4245090" />
-<img width="700" src="https://github.com/user-attachments/assets/b5a82b9c-df52-472b-b8ab-532758480fab" />
-<img width="700" src="https://github.com/user-attachments/assets/8f13cf00-bd79-408c-ac4a-9c4be2e3ed80" />
-<img width="700" src="https://github.com/user-attachments/assets/18f24da0-875c-4001-b125-d5bcbaa1b36c" />
-<img width="700" src="https://github.com/user-attachments/assets/def3724e-23b9-4f4f-8dc5-e50f617cd77e" /> 
+   
+1. In IAM, select Add Role Assignment.
+2. Select role, Contributor.
+<img width="500" src="https://github.com/user-attachments/assets/18f24da0-875c-4001-b125-d5bcbaa1b36c" />
+3. Add Managed Identity and save. 
+<img width="500" src="https://github.com/user-attachments/assets/def3724e-23b9-4f4f-8dc5-e50f617cd77e" /> 
 
  
 ### Set Up GitHub for Workflow
