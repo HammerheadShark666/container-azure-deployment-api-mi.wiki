@@ -12,5 +12,5 @@ The project uses Azure Managed Identity for deployment authentication.
 - [Create Container App](./Create-Container-App)
 - [Managed Identity](./Managed-Identity)
 - [GitHub Workflow](./Setup-GitHub-Workflow) 
-- [Test](./Test)
+- [Run Workflow Action](./Run-Workflow-Action)
 
