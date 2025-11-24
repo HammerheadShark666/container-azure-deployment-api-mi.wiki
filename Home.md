@@ -11,6 +11,6 @@ The project uses Azure Managed Identity for deployment authentication.
 - [Build Image and Push to Container Registry](./Build-and-Push-Image-to-Container-Registry)
 - [Create Container App](./Create-Container-App)
 - [Managed Identity](./Managed-Identity)
-- [GitHub Workflow](./GitHub-Workflow) 
+- [GitHub Workflow](./Setup-GitHub-Workflow) 
 - [Test](./Test)
 
